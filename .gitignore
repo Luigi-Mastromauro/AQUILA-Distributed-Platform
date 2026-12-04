@@ -1,0 +1,13 @@
+# runtime state, logs, environments, build outputs
+backend/data/
+backend/data-sim/
+backend/env/
+logs/
+**/node_modules/
+frontend/build/
+__pycache__/
+*.pyc
+.Xil/
+*.o
+image.mfs
+firmware/sample_project.sdk/sample_project/Debug/

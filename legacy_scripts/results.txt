@@ -1,0 +1,205 @@
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.3: 1974
+: Free, Time: 0.02ms
+10.0.0.7: 0
+: Free, Time: 0.03ms
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: Failed: Free
+10.0.0.1: 9
+: Busy, Time: 0.05ms
+10.0.0.7: 0
+: Busy, Time: 0.09ms
+All the FPGAs are busy. Task put in the queue: params3.txt, params4.txt, params5.txt, params6.txt, params7.txt, params8.txt, params9.txt, params10.txt, params11.txt, params12.txt, params13.txt, params14.txt, params15.txt, params16.txt, params17.txt, params18.txt, params19.txt, params20.txt, params21.txt, params22.txt, params23.txt, params24.txt, params25.txt, params26.txt, params27.txt, params28.txt, params29.txt, params30.txt, params31.txt, params32.txt, params33.txt, params34.txt, params35.txt, params36.txt, params37.txt, params38.txt, params39.txt, params40.txt
+10.0.0.1: 9
+: Busy, Time: 0.03ms
+10.0.0.3: 1974
+: Busy, Time: 0.14ms
+10.0.0.7: 0
+: Busy, Time: 0.15ms
+All the FPGAs are busy. Task put in the queue: params4.txt, params5.txt, params6.txt, params7.txt, params8.txt, params9.txt, params10.txt, params11.txt, params12.txt, params13.txt, params14.txt, params15.txt, params16.txt, params17.txt, params18.txt, params19.txt, params20.txt, params21.txt, params22.txt, params23.txt, params24.txt, params25.txt, params26.txt, params27.txt, params28.txt, params29.txt, params30.txt, params31.txt, params32.txt, params33.txt, params34.txt, params35.txt, params36.txt, params37.txt, params38.txt, params39.txt, params40.txt
+All the FPGAs are busy. Task put in the queue: params1.txt, params2.txt, params3.txt, params4.txt, params5.txt, params6.txt, params7.txt, params8.txt, params9.txt, params10.txt, params11.txt, params12.txt, params13.txt, params14.txt, params15.txt, params16.txt, params17.txt, params18.txt, params19.txt, params20.txt, params21.txt, params22.txt, params23.txt, params24.txt, params25.txt, params26.txt, params27.txt, params28.txt, params29.txt, params30.txt, params31.txt, params32.txt, params33.txt, params34.txt, params35.txt, params36.txt, params37.txt, params38.txt, params39.txt, params40.txt
+10.0.0.1: 9
+: Busy, Time: 0.04ms
+10.0.0.3: 1974
+: Busy, Time: 0.04ms
+10.0.0.7: 0
+: Busy, Time: 0.05ms
+All the FPGAs are busy. Task put in the queue: params4.txt, params5.txt, params6.txt, params7.txt, params8.txt, params9.txt, params10.txt, params11.txt, params12.txt, params13.txt, params14.txt, params15.txt, params16.txt, params17.txt, params18.txt, params19.txt, params20.txt, params21.txt, params22.txt, params23.txt, params24.txt, params25.txt, params26.txt, params27.txt, params28.txt, params29.txt, params30.txt, params31.txt, params32.txt, params33.txt, params34.txt, params35.txt, params36.txt, params37.txt, params38.txt, params39.txt, params40.txt
+10.0.0.1: Failed: Busy, Time: 10010.34ms
+10.0.0.3: 1974
+: Busy, Time: 0.15ms
+10.0.0.7: 0
+: Busy, Time: 0.15ms
+All the FPGAs are busy. Task put in the queue: params4.txt, params5.txt, params6.txt, params7.txt, params8.txt, params9.txt, params10.txt, params11.txt, params12.txt, params13.txt, params14.txt, params15.txt, params16.txt, params17.txt, params18.txt, params19.txt, params20.txt, params21.txt, params22.txt, params23.txt, params24.txt, params25.txt, params26.txt, params27.txt, params28.txt, params29.txt, params30.txt, params31.txt, params32.txt, params33.txt, params34.txt, params35.txt, params36.txt, params37.txt, params38.txt, params39.txt, params40.txt
+All the FPGAs are busy. Task put in the queue: params1.txt, params2.txt, params3.txt, params4.txt, params5.txt, params6.txt, params7.txt, params8.txt, params9.txt, params10.txt, params11.txt, params12.txt, params13.txt, params14.txt, params15.txt, params16.txt, params17.txt, params18.txt, params19.txt, params20.txt, params21.txt, params22.txt, params23.txt, params24.txt, params25.txt, params26.txt, params27.txt, params28.txt, params29.txt, params30.txt, params31.txt, params32.txt, params33.txt, params34.txt, params35.txt, params36.txt, params37.txt, params38.txt, params39.txt, params40.txt
+10.0.0.1: 9
+: Busy, Time: 0.08ms
+10.0.0.3: 1974
+: Busy, Time: 0.06ms
+10.0.0.7: 0
+: Busy, Time: 0.11ms
+All the FPGAs are busy. Task put in the queue: params4.txt, params5.txt, params6.txt, params7.txt, params8.txt, params9.txt, params10.txt, params11.txt, params12.txt, params13.txt, params14.txt, params15.txt, params16.txt, params17.txt, params18.txt, params19.txt, params20.txt, params21.txt, params22.txt, params23.txt, params24.txt, params25.txt, params26.txt, params27.txt, params28.txt, params29.txt, params30.txt, params31.txt, params32.txt, params33.txt, params34.txt, params35.txt, params36.txt, params37.txt, params38.txt, params39.txt, params40.txt
+10.0.0.1: 9
+: Busy, Time: 0.13ms
+10.0.0.3: 1974
+: Busy, Time: 0.09ms
+10.0.0.7: 0
+: Busy, Time: 0.03ms
+All the FPGAs are busy. Task put in the queue: params4.txt, params5.txt, params6.txt, params7.txt, params8.txt, params9.txt, params10.txt, params11.txt, params12.txt, params13.txt, params14.txt, params15.txt, params16.txt, params17.txt, params18.txt, params19.txt, params20.txt, params21.txt, params22.txt, params23.txt, params24.txt, params25.txt, params26.txt, params27.txt, params28.txt, params29.txt, params30.txt, params31.txt, params32.txt, params33.txt, params34.txt, params35.txt, params36.txt, params37.txt, params38.txt, params39.txt, params40.txt
+10.0.0.1: 9
+: Busy, Time: 0.04ms
+10.0.0.3: 1974
+: Busy, Time: 0.07ms
+10.0.0.7: 0
+: Busy, Time: 0.04ms
+All the FPGAs are busy. Task put in the queue: params4.txt, params5.txt, params6.txt, params7.txt, params8.txt, params9.txt, params10.txt, params11.txt, params12.txt, params13.txt, params14.txt, params15.txt, params16.txt, params17.txt, params18.txt, params19.txt, params20.txt, params21.txt, params22.txt, params23.txt, params24.txt, params25.txt, params26.txt, params27.txt, params28.txt, params29.txt, params30.txt, params31.txt, params32.txt, params33.txt, params34.txt, params35.txt, params36.txt, params37.txt, params38.txt, params39.txt, params40.txt
+10.0.0.1: Failed: Busy, Time: 10003.04ms
+10.0.0.3: Failed: Busy, Time: 10010.27ms
+10.0.0.1: Failed: Busy, Time: 10010.22ms
+10.0.0.3: Failed: Busy, Time: 10001.83ms
+10.0.0.7: Failed: Busy, Time: 10010.23ms
+All the FPGAs are busy. Task put in the queue: params4.txt, params5.txt, params6.txt, params7.txt, params8.txt, params9.txt, params10.txt, params11.txt, params12.txt, params13.txt, params14.txt, params15.txt, params16.txt, params17.txt, params18.txt, params19.txt, params20.txt, params21.txt, params22.txt, params23.txt, params24.txt, params25.txt, params26.txt, params27.txt, params28.txt, params29.txt, params30.txt, params31.txt, params32.txt, params33.txt, params34.txt, params35.txt, params36.txt, params37.txt, params38.txt, params39.txt, params40.txt
+Tasks params1.txt, params2.txt, params3.txt, params4.txt, params5.txt, params6.txt, params7.txt, params8.txt, params9.txt, params10.txt, params11.txt, params12.txt, params13.txt, params14.txt, params15.txt, params16.txt, params17.txt, params18.txt, params19.txt, params20.txt, params21.txt, params22.txt, params23.txt, params24.txt, params25.txt, params26.txt, params27.txt, params28.txt, params29.txt, params30.txt, params31.txt, params32.txt, params33.txt, params34.txt, params35.txt, params36.txt, params37.txt, params38.txt, params39.txt, params40.txt are in the queue.
+10.0.0.1: 9
+
+10.0.0.3: 77798140
+
+10.0.0.7: 1974
+
+Tasks params4.txt, params5.txt, params6.txt, params7.txt, params8.txt, params9.txt, params10.txt, params11.txt, params12.txt, params13.txt, params14.txt, params15.txt, params16.txt, params17.txt, params18.txt, params19.txt, params20.txt, params21.txt, params22.txt, params23.txt, params24.txt, params25.txt, params26.txt, params27.txt, params28.txt, params29.txt, params30.txt, params31.txt, params32.txt, params33.txt, params34.txt, params35.txt, params36.txt, params37.txt, params38.txt, params39.txt, params40.txt are in the queue.
+10.0.0.3: Failed: Free, Time: 10008.22ms
+10.0.0.6: Failed: Free, Time: 10005.84ms
+10.0.0.7: Failed: Free, Time: 10009.95ms
+10.0.0.8: Failed: Free, Time: 10009.97ms
+10.0.0.9: Failed: Free, Time: 10009.03ms
+10.0.0.10: Failed: Free, Time: 10002.44ms
+10.0.0.11: Failed: Free, Time: 10008.04ms
+10.0.0.12: Failed: Free, Time: 10010.28ms
+10.0.0.13: Failed: Free, Time: 10001.45ms
+10.0.0.14: Failed: Free, Time: 10001.63ms
+10.0.0.15: Failed: Free, Time: 10010.19ms
+10.0.0.16: Failed: Free, Time: 10007.76ms
+10.0.0.17: Failed: Free, Time: 10010.51ms
+10.0.0.18: Failed: Free, Time: 10005.79ms
+10.0.0.19: Failed: Free, Time: 10004.98ms
+10.0.0.20: Failed: Free, Time: 10006.88ms
+10.0.0.21: Failed: Free, Time: 10008.39ms

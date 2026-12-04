@@ -1,0 +1,25 @@
+24 tasks, mean of 60 readings each (tenths of a degree):
+sensor_01.txt -> 249.78
+sensor_02.txt -> 236.30
+sensor_03.txt -> 236.13
+sensor_04.txt -> 215.30
+sensor_05.txt -> 225.13
+sensor_06.txt -> 207.46
+sensor_07.txt -> 201.61
+sensor_08.txt -> 232.78
+sensor_09.txt -> 221.23
+sensor_10.txt -> 212.78
+sensor_11.txt -> 223.71
+sensor_12.txt -> 245.41
+sensor_13.txt -> 178.63
+sensor_14.txt -> 221.43
+sensor_15.txt -> 232.46
+sensor_16.txt -> 212.68
+sensor_17.txt -> 241.08
+sensor_18.txt -> 203.86
+sensor_19.txt -> 186.33
+sensor_20.txt -> 212.53
+sensor_21.txt -> 202.78
+sensor_22.txt -> 246.13
+sensor_23.txt -> 238.36
+sensor_24.txt -> 190.61

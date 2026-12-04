@@ -1,0 +1,8 @@
+# Versions that run on the head node (Ubuntu 18.04, Python 3.6) and on Python 3.8+.
+# No other dependency: TFTP is implemented in Aquila/tftp.py.
+fastapi==0.83.0
+pydantic==1.9.2
+starlette==0.19.1
+uvicorn==0.16.0
+python-multipart==0.0.5
+anyio==3.6.2

@@ -1,0 +1,1345 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spirit:component xmlns:xilinx="http://www.xilinx.com" xmlns:spirit="http://www.spiritconsortium.org/XMLSchema/SPIRIT/1685-2009" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <spirit:vendor>user.org</spirit:vendor>
+  <spirit:library>customized_ip</spirit:library>
+  <spirit:name>template_AXIS_to_native_fifo_1_0</spirit:name>
+  <spirit:version>1.0</spirit:version>
+  <spirit:busInterfaces>
+    <spirit:busInterface>
+      <spirit:name>S00_AXIS</spirit:name>
+      <spirit:busType spirit:vendor="xilinx.com" spirit:library="interface" spirit:name="axis" spirit:version="1.0"/>
+      <spirit:abstractionType spirit:vendor="xilinx.com" spirit:library="interface" spirit:name="axis_rtl" spirit:version="1.0"/>
+      <spirit:slave/>
+      <spirit:portMaps>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>TDATA</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>s00_axis_tdata</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>TSTRB</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>s00_axis_tstrb</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>TLAST</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>s00_axis_tlast</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>TVALID</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>s00_axis_tvalid</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>TREADY</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>s00_axis_tready</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+      </spirit:portMaps>
+      <spirit:parameters>
+        <spirit:parameter>
+          <spirit:name>WIZ_DATA_WIDTH</spirit:name>
+          <spirit:value spirit:format="long" spirit:id="BUSIFPARAM_VALUE.S00_AXIS.WIZ_DATA_WIDTH" spirit:choiceRef="choice_list_6fc15197">32</spirit:value>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>TDATA_NUM_BYTES</spirit:name>
+          <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.S00_AXIS.TDATA_NUM_BYTES">4</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>TDEST_WIDTH</spirit:name>
+          <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.S00_AXIS.TDEST_WIDTH">0</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>TID_WIDTH</spirit:name>
+          <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.S00_AXIS.TID_WIDTH">0</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>TUSER_WIDTH</spirit:name>
+          <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.S00_AXIS.TUSER_WIDTH">0</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>HAS_TREADY</spirit:name>
+          <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.S00_AXIS.HAS_TREADY">1</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>HAS_TSTRB</spirit:name>
+          <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.S00_AXIS.HAS_TSTRB">1</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>HAS_TKEEP</spirit:name>
+          <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.S00_AXIS.HAS_TKEEP">0</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>HAS_TLAST</spirit:name>
+          <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.S00_AXIS.HAS_TLAST">1</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>FREQ_HZ</spirit:name>
+          <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.S00_AXIS.FREQ_HZ">100000000</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>PHASE</spirit:name>
+          <spirit:value spirit:format="float" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.S00_AXIS.PHASE">0.000</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>CLK_DOMAIN</spirit:name>
+          <spirit:value spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.S00_AXIS.CLK_DOMAIN">template_processing_system7_0_0_FCLK_CLK0</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>LAYERED_METADATA</spirit:name>
+          <spirit:value spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.S00_AXIS.LAYERED_METADATA">undef</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>INSERT_VIP</spirit:name>
+          <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="BUSIFPARAM_VALUE.S00_AXIS.INSERT_VIP">0</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>simulation.rtl</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+      </spirit:parameters>
+    </spirit:busInterface>
+    <spirit:busInterface>
+      <spirit:name>S00_AXIS_RST</spirit:name>
+      <spirit:busType spirit:vendor="xilinx.com" spirit:library="signal" spirit:name="reset" spirit:version="1.0"/>
+      <spirit:abstractionType spirit:vendor="xilinx.com" spirit:library="signal" spirit:name="reset_rtl" spirit:version="1.0"/>
+      <spirit:slave/>
+      <spirit:portMaps>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>RST</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>s00_axis_aresetn</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+      </spirit:portMaps>
+      <spirit:parameters>
+        <spirit:parameter>
+          <spirit:name>POLARITY</spirit:name>
+          <spirit:value spirit:id="BUSIFPARAM_VALUE.S00_AXIS_RST.POLARITY" spirit:choiceRef="choice_list_9d8b0d81">ACTIVE_LOW</spirit:value>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>INSERT_VIP</spirit:name>
+          <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="BUSIFPARAM_VALUE.S00_AXIS_RST.INSERT_VIP">0</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>simulation.rtl</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+      </spirit:parameters>
+    </spirit:busInterface>
+    <spirit:busInterface>
+      <spirit:name>S00_AXIS_CLK</spirit:name>
+      <spirit:busType spirit:vendor="xilinx.com" spirit:library="signal" spirit:name="clock" spirit:version="1.0"/>
+      <spirit:abstractionType spirit:vendor="xilinx.com" spirit:library="signal" spirit:name="clock_rtl" spirit:version="1.0"/>
+      <spirit:slave/>
+      <spirit:portMaps>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CLK</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>s00_axis_aclk</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+      </spirit:portMaps>
+      <spirit:parameters>
+        <spirit:parameter>
+          <spirit:name>ASSOCIATED_BUSIF</spirit:name>
+          <spirit:value spirit:id="BUSIFPARAM_VALUE.S00_AXIS_CLK.ASSOCIATED_BUSIF">S00_AXIS</spirit:value>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>ASSOCIATED_RESET</spirit:name>
+          <spirit:value spirit:id="BUSIFPARAM_VALUE.S00_AXIS_CLK.ASSOCIATED_RESET">s00_axis_aresetn</spirit:value>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>FREQ_HZ</spirit:name>
+          <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.S00_AXIS_CLK.FREQ_HZ">100000000</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>PHASE</spirit:name>
+          <spirit:value spirit:format="float" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.S00_AXIS_CLK.PHASE">0.000</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>CLK_DOMAIN</spirit:name>
+          <spirit:value spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.S00_AXIS_CLK.CLK_DOMAIN">template_processing_system7_0_0_FCLK_CLK0</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>INSERT_VIP</spirit:name>
+          <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="BUSIFPARAM_VALUE.S00_AXIS_CLK.INSERT_VIP">0</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>simulation.rtl</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+      </spirit:parameters>
+    </spirit:busInterface>
+    <spirit:busInterface>
+      <spirit:name>fifo_rd_clk</spirit:name>
+      <spirit:busType spirit:vendor="xilinx.com" spirit:library="signal" spirit:name="clock" spirit:version="1.0"/>
+      <spirit:abstractionType spirit:vendor="xilinx.com" spirit:library="signal" spirit:name="clock_rtl" spirit:version="1.0"/>
+      <spirit:slave/>
+      <spirit:portMaps>
+        <spirit:portMap>
+          <spirit:logicalPort>
+            <spirit:name>CLK</spirit:name>
+          </spirit:logicalPort>
+          <spirit:physicalPort>
+            <spirit:name>fifo_rd_clk</spirit:name>
+          </spirit:physicalPort>
+        </spirit:portMap>
+      </spirit:portMaps>
+      <spirit:parameters>
+        <spirit:parameter>
+          <spirit:name>FREQ_HZ</spirit:name>
+          <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.FIFO_RD_CLK.FREQ_HZ">77000000</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>PHASE</spirit:name>
+          <spirit:value spirit:format="float" spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.FIFO_RD_CLK.PHASE">0.0</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>CLK_DOMAIN</spirit:name>
+          <spirit:value spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.FIFO_RD_CLK.CLK_DOMAIN">/clk_wiz_0_clk_out1</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>ASSOCIATED_BUSIF</spirit:name>
+          <spirit:value spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.FIFO_RD_CLK.ASSOCIATED_BUSIF"/>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>ASSOCIATED_RESET</spirit:name>
+          <spirit:value spirit:resolve="generated" spirit:id="BUSIFPARAM_VALUE.FIFO_RD_CLK.ASSOCIATED_RESET"/>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>none</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+        <spirit:parameter>
+          <spirit:name>INSERT_VIP</spirit:name>
+          <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="BUSIFPARAM_VALUE.FIFO_RD_CLK.INSERT_VIP">0</spirit:value>
+          <spirit:vendorExtensions>
+            <xilinx:parameterInfo>
+              <xilinx:parameterUsage>simulation.rtl</xilinx:parameterUsage>
+            </xilinx:parameterInfo>
+          </spirit:vendorExtensions>
+        </spirit:parameter>
+      </spirit:parameters>
+    </spirit:busInterface>
+  </spirit:busInterfaces>
+  <spirit:model>
+    <spirit:views>
+      <spirit:view>
+        <spirit:name>xilinx_verilogsynthesis</spirit:name>
+        <spirit:displayName>Verilog Synthesis</spirit:displayName>
+        <spirit:envIdentifier>verilogSource:vivado.xilinx.com:synthesis</spirit:envIdentifier>
+        <spirit:language>verilog</spirit:language>
+        <spirit:modelName>AXIS_to_native_fifo_v1_1</spirit:modelName>
+        <spirit:fileSetRef>
+          <spirit:localName>xilinx_verilogsynthesis_view_fileset</spirit:localName>
+        </spirit:fileSetRef>
+        <spirit:parameters>
+          <spirit:parameter>
+            <spirit:name>GENtimestamp</spirit:name>
+            <spirit:value>Thu May 16 16:56:00 UTC 2019</spirit:value>
+          </spirit:parameter>
+          <spirit:parameter>
+            <spirit:name>outputProductCRC</spirit:name>
+            <spirit:value>9:64a76fd0</spirit:value>
+          </spirit:parameter>
+        </spirit:parameters>
+      </spirit:view>
+      <spirit:view>
+        <spirit:name>xilinx_verilogsynthesiswrapper</spirit:name>
+        <spirit:displayName>Verilog Synthesis Wrapper</spirit:displayName>
+        <spirit:envIdentifier>verilogSource:vivado.xilinx.com:synthesis.wrapper</spirit:envIdentifier>
+        <spirit:language>verilog</spirit:language>
+        <spirit:modelName>template_AXIS_to_native_fifo_1_0</spirit:modelName>
+        <spirit:fileSetRef>
+          <spirit:localName>xilinx_verilogsynthesiswrapper_view_fileset</spirit:localName>
+        </spirit:fileSetRef>
+        <spirit:parameters>
+          <spirit:parameter>
+            <spirit:name>GENtimestamp</spirit:name>
+            <spirit:value>Thu May 16 16:56:00 UTC 2019</spirit:value>
+          </spirit:parameter>
+          <spirit:parameter>
+            <spirit:name>outputProductCRC</spirit:name>
+            <spirit:value>9:64a76fd0</spirit:value>
+          </spirit:parameter>
+        </spirit:parameters>
+      </spirit:view>
+      <spirit:view>
+        <spirit:name>xilinx_verilogbehavioralsimulation</spirit:name>
+        <spirit:displayName>Verilog Simulation</spirit:displayName>
+        <spirit:envIdentifier>verilogSource:vivado.xilinx.com:simulation</spirit:envIdentifier>
+        <spirit:language>verilog</spirit:language>
+        <spirit:modelName>AXIS_to_native_fifo_v1_1</spirit:modelName>
+        <spirit:fileSetRef>
+          <spirit:localName>xilinx_verilogbehavioralsimulation_view_fileset</spirit:localName>
+        </spirit:fileSetRef>
+        <spirit:parameters>
+          <spirit:parameter>
+            <spirit:name>GENtimestamp</spirit:name>
+            <spirit:value>Thu May 16 16:56:00 UTC 2019</spirit:value>
+          </spirit:parameter>
+          <spirit:parameter>
+            <spirit:name>outputProductCRC</spirit:name>
+            <spirit:value>9:4be9fe01</spirit:value>
+          </spirit:parameter>
+        </spirit:parameters>
+      </spirit:view>
+      <spirit:view>
+        <spirit:name>xilinx_verilogsimulationwrapper</spirit:name>
+        <spirit:displayName>Verilog Simulation Wrapper</spirit:displayName>
+        <spirit:envIdentifier>verilogSource:vivado.xilinx.com:simulation.wrapper</spirit:envIdentifier>
+        <spirit:language>verilog</spirit:language>
+        <spirit:modelName>template_AXIS_to_native_fifo_1_0</spirit:modelName>
+        <spirit:fileSetRef>
+          <spirit:localName>xilinx_verilogsimulationwrapper_view_fileset</spirit:localName>
+        </spirit:fileSetRef>
+        <spirit:parameters>
+          <spirit:parameter>
+            <spirit:name>GENtimestamp</spirit:name>
+            <spirit:value>Thu May 16 16:56:00 UTC 2019</spirit:value>
+          </spirit:parameter>
+          <spirit:parameter>
+            <spirit:name>outputProductCRC</spirit:name>
+            <spirit:value>9:4be9fe01</spirit:value>
+          </spirit:parameter>
+        </spirit:parameters>
+      </spirit:view>
+    </spirit:views>
+    <spirit:ports>
+      <spirit:port>
+        <spirit:name>FIFO_READ_0_empty</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>FIFO_READ_0_rd_data</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="(spirit:decode(id(&apos;MODELPARAM_VALUE.C_S00_AXIS_TDATA_WIDTH&apos;)) - 1)">31</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic_vector</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>FIFO_READ_0_rd_en</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>fifo_rd_clk</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>fifo_rd_valid</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>std_logic</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>s00_axis_tdata</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="(spirit:decode(id(&apos;MODELPARAM_VALUE.C_S00_AXIS_TDATA_WIDTH&apos;)) - 1)">31</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>s00_axis_tstrb</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:vector>
+            <spirit:left spirit:format="long" spirit:resolve="dependent" spirit:dependency="((spirit:decode(id(&apos;MODELPARAM_VALUE.C_S00_AXIS_TDATA_WIDTH&apos;)) / 8) - 1)">3</spirit:left>
+            <spirit:right spirit:format="long">0</spirit:right>
+          </spirit:vector>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>s00_axis_tlast</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>s00_axis_tvalid</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>s00_axis_tready</spirit:name>
+        <spirit:wire>
+          <spirit:direction>out</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>s00_axis_aclk</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+      <spirit:port>
+        <spirit:name>s00_axis_aresetn</spirit:name>
+        <spirit:wire>
+          <spirit:direction>in</spirit:direction>
+          <spirit:wireTypeDefs>
+            <spirit:wireTypeDef>
+              <spirit:typeName>wire</spirit:typeName>
+              <spirit:viewNameRef>xilinx_verilogsynthesis</spirit:viewNameRef>
+              <spirit:viewNameRef>xilinx_verilogbehavioralsimulation</spirit:viewNameRef>
+            </spirit:wireTypeDef>
+          </spirit:wireTypeDefs>
+        </spirit:wire>
+      </spirit:port>
+    </spirit:ports>
+    <spirit:modelParameters>
+      <spirit:modelParameter xsi:type="spirit:nameValueTypeType" spirit:dataType="integer">
+        <spirit:name>C_S00_AXIS_TDATA_WIDTH</spirit:name>
+        <spirit:displayName>C S00 AXIS TDATA WIDTH</spirit:displayName>
+        <spirit:description>AXI4Stream sink: Data Width</spirit:description>
+        <spirit:value spirit:format="long" spirit:resolve="generated" spirit:id="MODELPARAM_VALUE.C_S00_AXIS_TDATA_WIDTH" spirit:order="3" spirit:rangeType="long">32</spirit:value>
+      </spirit:modelParameter>
+    </spirit:modelParameters>
+  </spirit:model>
+  <spirit:choices>
+    <spirit:choice>
+      <spirit:name>choice_list_6fc15197</spirit:name>
+      <spirit:enumeration>32</spirit:enumeration>
+    </spirit:choice>
+    <spirit:choice>
+      <spirit:name>choice_list_9d8b0d81</spirit:name>
+      <spirit:enumeration>ACTIVE_HIGH</spirit:enumeration>
+      <spirit:enumeration>ACTIVE_LOW</spirit:enumeration>
+    </spirit:choice>
+  </spirit:choices>
+  <spirit:fileSets>
+    <spirit:fileSet>
+      <spirit:name>xilinx_verilogsynthesis_view_fileset</spirit:name>
+      <spirit:file>
+        <spirit:name>hdl/native_fifo/native_fifo_ooc.xdc</spirit:name>
+        <spirit:userFileType>xdc</spirit:userFileType>
+        <spirit:userFileType>SCOPED_TO_REF_native_fifo</spirit:userFileType>
+        <spirit:userFileType>USED_IN_out_of_context</spirit:userFileType>
+      </spirit:file>
+      <spirit:file>
+        <spirit:name>hdl/native_fifo/ip/native_fifo_fifo_generator_0_0/native_fifo_fifo_generator_0_0.xci</spirit:name>
+        <spirit:userFileType>xci</spirit:userFileType>
+      </spirit:file>
+      <spirit:file>
+        <spirit:name>../../ipshared/609c/hdl/AXIS_to_native_fifo_v1_1_S00_AXIS.v</spirit:name>
+        <spirit:fileType>verilogSource</spirit:fileType>
+      </spirit:file>
+      <spirit:file>
+        <spirit:name>../../ipshared/609c/hdl/native_fifo/synth/native_fifo.v</spirit:name>
+        <spirit:fileType>verilogSource</spirit:fileType>
+      </spirit:file>
+      <spirit:file>
+        <spirit:name>../../ipshared/609c/hdl/native_fifo/hdl/native_fifo_wrapper.v</spirit:name>
+        <spirit:fileType>verilogSource</spirit:fileType>
+      </spirit:file>
+      <spirit:file>
+        <spirit:name>../../ipshared/609c/hdl/AXIS_to_native_fifo_v1_1.v</spirit:name>
+        <spirit:fileType>verilogSource</spirit:fileType>
+      </spirit:file>
+    </spirit:fileSet>
+    <spirit:fileSet>
+      <spirit:name>xilinx_verilogsynthesiswrapper_view_fileset</spirit:name>
+      <spirit:file>
+        <spirit:name>synth/template_AXIS_to_native_fifo_1_0.v</spirit:name>
+        <spirit:fileType>verilogSource</spirit:fileType>
+        <spirit:logicalName>xil_defaultlib</spirit:logicalName>
+      </spirit:file>
+    </spirit:fileSet>
+    <spirit:fileSet>
+      <spirit:name>xilinx_verilogbehavioralsimulation_view_fileset</spirit:name>
+      <spirit:file>
+        <spirit:name>hdl/native_fifo/ip/native_fifo_fifo_generator_0_0/native_fifo_fifo_generator_0_0.xci</spirit:name>
+        <spirit:userFileType>xci</spirit:userFileType>
+      </spirit:file>
+      <spirit:file>
+        <spirit:name>../../ipshared/609c/hdl/AXIS_to_native_fifo_v1_1_S00_AXIS.v</spirit:name>
+        <spirit:fileType>verilogSource</spirit:fileType>
+      </spirit:file>
+      <spirit:file>
+        <spirit:name>../../ipshared/609c/hdl/native_fifo/synth/native_fifo.v</spirit:name>
+        <spirit:fileType>verilogSource</spirit:fileType>
+      </spirit:file>
+      <spirit:file>
+        <spirit:name>../../ipshared/609c/hdl/native_fifo/hdl/native_fifo_wrapper.v</spirit:name>
+        <spirit:fileType>verilogSource</spirit:fileType>
+      </spirit:file>
+      <spirit:file>
+        <spirit:name>../../ipshared/609c/hdl/AXIS_to_native_fifo_v1_1.v</spirit:name>
+        <spirit:fileType>verilogSource</spirit:fileType>
+      </spirit:file>
+    </spirit:fileSet>
+    <spirit:fileSet>
+      <spirit:name>xilinx_verilogsimulationwrapper_view_fileset</spirit:name>
+      <spirit:file>
+        <spirit:name>sim/template_AXIS_to_native_fifo_1_0.v</spirit:name>
+        <spirit:fileType>verilogSource</spirit:fileType>
+        <spirit:logicalName>xil_defaultlib</spirit:logicalName>
+      </spirit:file>
+    </spirit:fileSet>
+  </spirit:fileSets>
+  <spirit:description>My new AXI IP</spirit:description>
+  <spirit:parameters>
+    <spirit:parameter>
+      <spirit:name>C_S00_AXIS_TDATA_WIDTH</spirit:name>
+      <spirit:displayName>C S00 AXIS TDATA WIDTH</spirit:displayName>
+      <spirit:description>AXI4Stream sink: Data Width</spirit:description>
+      <spirit:value spirit:format="long" spirit:resolve="user" spirit:id="PARAM_VALUE.C_S00_AXIS_TDATA_WIDTH" spirit:choiceRef="choice_list_6fc15197" spirit:order="3">32</spirit:value>
+      <spirit:vendorExtensions>
+        <xilinx:parameterInfo>
+          <xilinx:enablement>
+            <xilinx:isEnabled xilinx:id="PARAM_ENABLEMENT.C_S00_AXIS_TDATA_WIDTH">false</xilinx:isEnabled>
+          </xilinx:enablement>
+        </xilinx:parameterInfo>
+      </spirit:vendorExtensions>
+    </spirit:parameter>
+    <spirit:parameter>
+      <spirit:name>Component_Name</spirit:name>
+      <spirit:value spirit:resolve="user" spirit:id="PARAM_VALUE.Component_Name" spirit:order="1">template_AXIS_to_native_fifo_1_0</spirit:value>
+    </spirit:parameter>
+  </spirit:parameters>
+  <spirit:vendorExtensions>
+    <xilinx:coreExtensions>
+      <xilinx:displayName>AXIS_to_native_fifo_v1.1</xilinx:displayName>
+      <xilinx:xpmLibraries>
+        <xilinx:xpmLibrary>XPM_MEMORY</xilinx:xpmLibrary>
+        <xilinx:xpmLibrary>XPM_CDC</xilinx:xpmLibrary>
+      </xilinx:xpmLibraries>
+      <xilinx:coreRevision>21</xilinx:coreRevision>
+      <xilinx:tags>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@70df89ed_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@284ed3ec_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@72e665e6_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5d4200ea_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2e75983d_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7c56b588_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@716ee14e_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5bc3ccac_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@62d7be27_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@31fc5d50_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2368f5e0_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@cbea421_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@73f1f549_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@48dfa747_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@854235b_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@56f637ea_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@123168b5_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5fd11819_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7f0c061e_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@33dbdebf_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@29f6bbb8_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@67369b2f_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@79dc3945_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@312add6f_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7d391d50_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4c6471c7_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@77e950a9_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4e28c40a_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@acf30e3_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7f0deea7_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@f2bbc10_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3be4ee68_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6b9e88e_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3f8d6178_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7a2046cf_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@344f06f5_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@31d2b926_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@23194693_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2b674916_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@373a9fa3_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5f45be68_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1d37aee8_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@20b7a901_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1917a313_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@ca893e2_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@29954349_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6334369e_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2977edd6_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1ccf42f7_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2848d464_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@329c9e4_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@20521958_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@966e502_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@255587ac_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@37d22dd4_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6a319272_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4dec1d53_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5b37c386_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1af3f3e0_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6c9aab6d_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@285dbd59_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@36622994_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2d650d0_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7b6f8dcc_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@37eb6aa5_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@35ccc8de_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@794e6128_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@248387d4_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@195b3997_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@69e5e788_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@224d04af_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@45d16c65_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5361eb64_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@16326631_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3478bb70_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1aaa9578_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@46a691ed_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1c87f02_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@757f26f1_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@f99901f_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7472fd5b_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@338ea1f_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@21f47bf7_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@591a95d5_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@308bdf66_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@194e27e_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@8e62dc2_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@51e7bc31_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@653ffd68_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@d198dd1_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2976261e_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7936980_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6df8ec5d_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4558a7d0_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@66bb6e93_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4c04074_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@166045e6_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6d4fe8f4_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1c5e49cb_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3da9f3c_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@8ac203d_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@77d0a685_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@63540444_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@427c9cfe_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@23cbf4ae_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@18a2c61e_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6e3a113e_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1b72416b_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5ed2e6e6_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@56a95d4e_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2fdf36ad_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4a7f73b7_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7e7ba478_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@68289b42_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@34829ac3_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6a9b56c1_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@36a8c582_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@79f116ad_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7101f8ee_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1f1e4d16_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@150e07ac_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@71c6263c_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3112a36d_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@379d14e6_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6863072d_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1a08523d_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7445de24_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4ea06eec_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7cb4d087_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4c91972d_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@345f6bbd_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2e260274_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6ed22dbf_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6abfe6c9_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@72171be3_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@52bfd8b1_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@602aa88_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@75929844_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@a9e8181_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2b8a3653_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@149daf9a_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1c1bdd55_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2a6f5eac_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6090b2f1_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7bcc5696_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@469a6153_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@652a8b04_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1b629642_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6a404ad_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7852c8d3_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@497bf4e9_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3414923f_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@67c690ef_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6d4f040d_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@627825d9_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@57672b55_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5e699f1f_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2a2886c8_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@31b6bece_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7d75303f_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@137d142a_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@48b1c788_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4ed575a2_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@75fc6cab_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4d2d1bd0_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2f17f7cf_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5405f104_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@49963e95_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2a884602_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@23e91d19_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1092518d_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4942811d_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@47803423_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4f7d2b00_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@43e32900_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@317e1b58_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4e7a3a9c_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1932e4e5_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@501915ff_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3861a981_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2c9a7d28_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@76393913_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@116dad81_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5973384_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@317e62b5_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3068862_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5ce2d4a3_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@15d6e23a_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@286cc5a5_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6444956b_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6d7cb551_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5235bc20_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1bf6ba66_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@985cfdb_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@8df4cd5_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5b0e91ce_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@412cde83_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@598e4e5a_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3e4ae135_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@322d99ea_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@731ca0c2_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@276fb01a_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5de49a59_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2287ea20_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7019c2c6_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@38907763_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3e1016dd_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@391fc1a9_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4caa79cc_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5200e528_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4dab7268_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@11d63b3a_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5a7e55b8_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@11587d4c_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6bd2318b_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@27214b3_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6a3a869c_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@434086ac_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@53b02eb8_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@32671f55_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@105ef602_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@12d76b95_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@dfdfd94_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@42013b66_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3b97f7d6_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@413da65_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7aa2a368_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@148b1df5_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2391f7b6_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@61fb1349_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@50ef3ac7_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@62fd6c21_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5ec6d1bb_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@78a4e9f_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@25f6ca30_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4804d909_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1dcdcc27_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6aa16cda_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@438e1e1d_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@78ace4_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@12a1f696_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@12c3e041_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@87bfade_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4122358a_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@516a48d2_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6e2312ed_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5b8bc74f_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6b1b2d34_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2f6ebc55_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@58faec6b_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@674992f9_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3ee9c938_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@66888376_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@214e75c0_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@9149cc7_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@37327d71_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@626e1b81_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2ae52bbd_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2509b6e2_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4a670bb0_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6bee55c1_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@684ca792_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@58339e8a_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@393745e5_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5fe9d084_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@f4d6265_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@59e2d42f_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@48624333_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5265dfd6_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@771f1cd0_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6b6b987a_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@9990f5b_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6f85028f_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3663c8e6_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5200c77f_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1b4e0378_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1497f8f1_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1d89fd95_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3e04fe03_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7fe527dd_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1f99bf48_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5f46f265_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@56303344_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6bcb55d3_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@67e7ce57_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6bde61a2_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@731fcf01_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@36332eb5_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4427cebd_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@230d60e9_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@76d7d971_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@782cf0c4_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3f88468a_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@238b4395_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4ed89c91_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@79912455_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4d4454df_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@75c3c150_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@55c8b057_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@500378b8_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5d7a489b_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7de8ca5f_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@34d60e8d_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@71bd4aec_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@30658904_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7b36c505_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5147d260_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@122bb1e_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@73034e10_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2c13b06a_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5be7d875_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@653ee1d0_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1b2c2f96_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7ad93dd9_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1bc64f9f_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@78d38d7b_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6e803097_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@649a267c_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1c06243f_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@32ab0a61_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1456a84d_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@46a9ab55_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@54d564e3_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@26cf899f_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@266011cf_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5740d9fd_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2a3f91d1_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@730f0057_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2095989c_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2a7facb_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6fdda308_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@39e3abce_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@453dadc9_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@62f6bc81_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@f54171_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@326380dc_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3f3e72bb_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@721921b1_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@656073b5_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4b920737_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4d62bbea_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7adc86f6_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@28809c65_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7a15ef86_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3042bafd_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@16f96271_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@20e0efb7_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@17bdcbe0_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5bd2d15a_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@72f0347a_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1b6e2cb6_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@79d2f6f7_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@639a561f_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@70514f5d_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@32a11ef4_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@29f46135_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6255927c_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@27c39e0c_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6df099bc_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7facb938_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7e5db390_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@63c61be6_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@25928ec8_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@10629a87_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@667d0d4a_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@23f0ca1e_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7731e83c_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7b5b9815_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@591066fe_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@33e7d76f_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@47eee6d0_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@10d5e044_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@44e9f70a_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@63c00d22_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4374028b_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7f3a1436_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@830a16f_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3b47f2c9_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6f6c0374_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6714bb61_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@98c08d1_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@438696b8_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@49200a77_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4aa8c0c4_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2d732e8_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@57d15ab7_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@586ef50_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3e15d45e_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@560a11df_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@43cb4f3c_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4a586d20_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@450dbc78_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@29a55d9d_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@232b544f_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@75bd3d0f_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@bd00217_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4ab54db4_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@34f5f19c_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@72970d9b_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6d463989_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7e2b1656_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3bc763df_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1194fed7_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@618a584b_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@e39146b_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@58bf4d99_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@684dfec7_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@b34d22d_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2f16a686_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@78200829_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@131532ee_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@145ce305_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@388ff06e_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@69705ff_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@34a345fa_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5222fd70_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@20dbdf34_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7a368eee_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@175c0821_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@46eda20e_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7e7888be_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@67efe74e_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3961937d_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2fbf2575_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@694efcc_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5e3c7dc7_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@742b0b29_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7f5d9d55_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2f94a77e_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7f120174_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5b6d1ad9_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@12f2680e_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2439df72_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@73c66b01_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@348b633f_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@214e33d2_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@e2d2095_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@63b79dac_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2e16d63_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2a63c468_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@43d0bf50_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4e65453d_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@699e680a_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@976ae16_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@56885396_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6c07d882_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@484dfe62_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@15cedf7e_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@72572a1c_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7caf0f71_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3bceefb1_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2508d611_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5f44322_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6d89c7e9_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7498a52c_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4f177b70_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@34f694cc_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5fc57324_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@58557da4_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@69decb68_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6fac553c_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@d08fbd3_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3ade6985_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5dd9787e_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@52036011_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@574d98b4_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@13790689_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2e3393e_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4da64498_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2bddda71_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@48e8f0cf_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@37f1949_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@382ed86f_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@683c746b_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6581a75_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@72aec274_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@40a4b5d1_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@71c15d70_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3b171021_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@498b4414_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@64c89261_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@801a5a7_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2c0af2a1_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@69d79e25_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5750c0b8_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@48a5059d_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1bb47b2a_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@589d68bd_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1f22dc57_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7185ffc0_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@77a90981_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4d120c8b_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3c89613_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@623b5b6b_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3709ce3f_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2407f77b_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@74601bbc_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2bb1e784_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@b50b80a_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@21d091cd_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3e1952c8_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@755896e7_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@43fa2b26_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4fd2b217_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@450f9c8e_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1d30931_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4c7d09b7_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1ceb4f9c_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@cdf49b_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2b2c2f75_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2c6eea40_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@669ea93f_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@290d9021_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@11c35823_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7fbf1bec_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@62d5386_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@a2bb2a3_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3869886a_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@71033891_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6b888f66_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@519291f1_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@d63ac8a_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@734519ef_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@872aac9_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@458a7dee_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@53a89095_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2b0dc958_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@55de35f1_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4b9f7817_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@43cd7487_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5011b977_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@534fed4b_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5f9fcae3_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@640e9792_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5c9eeb5e_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@311af87a_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4c450c66_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@716aaef1_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@71cb2504_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3ec470ad_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1581e70f_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@24650c88_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6417df2_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5bfd26aa_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@254b76d_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@574ea759_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@f8e5314_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@48418025_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@528b256b_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4899a245_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@38a5836_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@50bb9dde_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5e0e01bb_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@580d13ec_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3a3c5a52_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@17ffe364_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7bfa4da5_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4bc8a2f5_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@30d185a0_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@18d46147_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5e4eca47_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@71620c77_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@23f75a2b_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@c7eb8bb_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2bbf7e3d_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@49b3047b_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@654f4ae1_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@67d7f285_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4944daa8_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5a74d7e6_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@738b003f_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@5bae5c63_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@57c4817a_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@40c4ded6_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7c299baf_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1df2443f_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@1332bc28_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@25cdd97a_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3a922b98_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7fda6f0a_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@e0ff78f_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@667773f9_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@7419b7e9_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@46c7e167_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2b3d4d98_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@dab0813_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@721455eb_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@120dd1e6_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@6e1d3c8_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@3c89b1d4_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@37b684c3_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2e139a0e_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@a573ae0_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@da92cf5_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@388e40b_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@172224c1_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@29734720_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@4af72289_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@2ee4eb18_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+        <xilinx:tag xilinx:name="ui.data.coregen.dd@454bae18_ARCHIVE_LOCATION">/home/cluster/Documents/cluster_examples/ip_repo/AXIS_to_native_fifo_1.1</xilinx:tag>
+      </xilinx:tags>
+      <xilinx:configElementInfos>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.FIFO_RD_CLK.CLK_DOMAIN" xilinx:valueSource="ip_propagated" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.FIFO_RD_CLK.FREQ_HZ" xilinx:valueSource="ip_propagated" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.FIFO_RD_CLK.PHASE" xilinx:valueSource="ip_propagated" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.S00_AXIS.CLK_DOMAIN" xilinx:valueSource="default_prop" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.S00_AXIS.FREQ_HZ" xilinx:valueSource="user_prop" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.S00_AXIS.HAS_TKEEP" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.S00_AXIS.HAS_TLAST" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.S00_AXIS.HAS_TREADY" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.S00_AXIS.HAS_TSTRB" xilinx:valueSource="propagated" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.S00_AXIS.TDATA_NUM_BYTES" xilinx:valueSource="auto_prop" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.S00_AXIS.TDEST_WIDTH" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.S00_AXIS.TID_WIDTH" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.S00_AXIS.TUSER_WIDTH" xilinx:valueSource="constant" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.S00_AXIS_CLK.CLK_DOMAIN" xilinx:valueSource="default_prop" xilinx:valuePermission="bd"/>
+        <xilinx:configElementInfo xilinx:referenceId="BUSIFPARAM_VALUE.S00_AXIS_CLK.FREQ_HZ" xilinx:valueSource="user_prop" xilinx:valuePermission="bd"/>
+      </xilinx:configElementInfos>
+    </xilinx:coreExtensions>
+    <xilinx:packagingInfo>
+      <xilinx:xilinxVersion>2018.3</xilinx:xilinxVersion>
+      <xilinx:checksum xilinx:scope="busInterfaces" xilinx:value="c237c325"/>
+      <xilinx:checksum xilinx:scope="fileGroups" xilinx:value="93c4df4d"/>
+      <xilinx:checksum xilinx:scope="ports" xilinx:value="16cbeda4"/>
+      <xilinx:checksum xilinx:scope="hdlParameters" xilinx:value="1476b882"/>
+      <xilinx:checksum xilinx:scope="parameters" xilinx:value="564b8a67"/>
+    </xilinx:packagingInfo>
+  </spirit:vendorExtensions>
+</spirit:component>

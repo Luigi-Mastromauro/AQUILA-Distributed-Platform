@@ -1,0 +1,2 @@
+20 tasks, primes in [1, 2000000] split in ranges of 100000.
+Sum of all results = 148933 (= pi(2,000,000))
